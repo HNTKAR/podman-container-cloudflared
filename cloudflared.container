@@ -4,4 +4,4 @@ ContainerName=cloudflared
 Image=cloudflare/cloudflared:latest
 AutoUpdate=local
 EnvironmentFile=%h/podman/podman-container-cloudflared/.env
-Exec=tunnel --no-autoupdate run --token $KEY
+Exec=tunnel --no-autoupdate run --token $CLOUDFLARED_TOKEN
