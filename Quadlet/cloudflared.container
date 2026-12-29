@@ -1,0 +1,9 @@
+[Container]
+ServiceName=pc-cloudflared
+ContainerName=cloudflared
+Image=docker.io/cloudflare/cloudflared:latest
+AutoUpdate=local
+Exec=tunnel --no-autoupdate run --token $CLOUDFLARED_TOKEN
+
+[Service]
+EnvironmentFile=%h/git/network/.env
