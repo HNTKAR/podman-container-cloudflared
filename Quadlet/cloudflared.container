@@ -6,4 +6,4 @@ AutoUpdate=local
 Exec=tunnel --no-autoupdate run --token $CLOUDFLARED_TOKEN
 
 [Service]
-EnvironmentFile=%h/git/network/.env
+EnvironmentFile=%h/podman/network/.env
